@@ -21,7 +21,7 @@ O usuário autenticado como gerente adiciona membros a sua equipe através da op
 * Manter membros ( 2 casos de uso - Adicionar membros e excluir membros)
 * Manter eventos no calendário (4 casos de uso - CRUD)
 
-2. Membros da equipe ( 5 casos de uso)
+2. Membros da equipe ( 3 casos de uso)
 
 * Assumir as atividades (Read)
 * Finalizar as atividades (Update)
