@@ -25,6 +25,5 @@ O usuário autenticado como gerente adiciona membros a sua equipe através da op
 
 * Assumir as atividades (Read)
 * Finalizar as atividades (Update)
-* Sugerir tarefas
 * Emitir relatório da tarefa
 
