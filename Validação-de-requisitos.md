@@ -1,33 +1,38 @@
 # Validação de requisitos
 
-* Manter tarefa (4 casos de uso - CRUD)
-* Atribuir tarefa a um membro
-* Manter membros ( 2 casos de uso - Adicionar membros e excluir membros)
-* Manter eventos no calendário (4 casos de uso - CRUD)
-* Membros da equipe ( 3 casos de uso)
-* Assumir tarefa (Read)
-* Finalizar tarefa (Update)
-* Consultar eventos
+* Manter membros: O gerente da equipe pode colocar e excluir membros da equipe.
+
+* Manter tarefa: O gerente da equipe consegue criar tarefas, consegue editá-las ou até mesmo excluir.
+
+* Manter eventos no calendário: O gerente da equipe consegue criar eventos, consegue editá-las ou até mesmo excluir.
+
+* Assumir tarefa: O membro da equipe é responsável por atribuir uma tarefa a si mesmo.
+
+* Atribuir tarefa a um membro: O gerente da equipe consegue referenciar uma tarefa para um determinado membro.
+
+* Finalizar tarefa: O membro da equipe é responsável por finalizar a tarefa atribuída a ele.
+
+* Consultar eventos: O membro da equipe é responsável por prestar atenção ao calendário.
 
 ## Matriz CRUD
 | Funcionalidade x Entidade |  Membro  |  Tarefa  |  Evento  |
-| ------------------- | ------------------- | ------------------- | ------------------- |
-|  Manter tarefa |   |   |   |
-|  Atribuir tarefa |   |   |   |
-|  Manter membros |   |   |   |
-|  Manter eventos |   |   |   |
-|  Assumir tarefa |   |   |   |
-|  Finalizar tarefa |   |   |   |
-|  Consultar eventos |   |   |   |
+| ---------- | ---------- | ---------- | ---------- |
+|  Manter tarefa |   |  CRUD |   |
+|  Atribuir tarefa |   | C |   |
+|  Manter membros | CD |   |   |
+|  Manter eventos |   |   | CRUD |
+|  Assumir tarefa |   | R |   |
+|  Finalizar tarefa |   | U |   |
+|  Consultar eventos |   |   | R |
 
 
 ## Matriz Perfil x Funcionalidade
 | Primeiro cabeçalho  |  Membro  | Gerente |
-| ------------------- | ------------------- | ------------------- |
-|  Manter tarefa |   |   |  
-|  Atribuir tarefa |   |   |  
-|  Manter membros |   |   |   
-|  Manter eventos |   |   |   
-|  Assumir tarefa |   |   |   
-|  Finalizar tarefa |   |   |   
-|  Consultar eventos |   |   |   
+| ---------- | ---------- | ---------- |
+|  Manter tarefa |   | X |  
+|  Atribuir tarefa |   | X |  
+|  Manter membros |   | X |   
+|  Manter eventos |   | X |   
+|  Assumir tarefa | X |   |   
+|  Finalizar tarefa | X |   |   
+|  Consultar eventos | X |   |   
