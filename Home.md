@@ -23,5 +23,5 @@ O usuário autenticado como gerente adiciona membros a sua equipe através da op
 2. Membros da equipe ( 3 casos de uso)
 
 * Assumir tarefa (Read)
-* Finalizar as atividades (Update)
+* Finalizar tarefa (Update)
 * Consultar eventos
